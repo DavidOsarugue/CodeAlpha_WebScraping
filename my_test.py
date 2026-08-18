@@ -1,0 +1,1 @@
+print("I want to become a data analist.")
